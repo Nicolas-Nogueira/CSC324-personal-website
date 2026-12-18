@@ -2,151 +2,110 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta
-      name="description"
-      content="Nick Nogueira's soccer journey, teams, highlights, and achievements."
-    />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Nick's Soccer Journey</title>
-
-    <link href="css/styles.css" rel="stylesheet" /> 
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Nick Nogueira's soccer: how he plays, the teams he's played for, and highlight videos." />
+    <title>Soccer | Nick Nogueira</title>
+    <link href="css/styles.css" rel="stylesheet" />
   </head>
-
-  <body class="soccer-page">
-    <div class="wrapper">
-      <header>
-        <nav>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrapper">
+        <a class="site-name" href="index.html">Nick Nogueira</a>
+        <nav aria-label="Main">
           <ul class="nav-list">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="work&education.html">Work & Education</a></li>
-            <li><a href="soccer.html">Soccer</a></li>
+            <li><a href="index.html">About</a></li>
+            <li><a href="work&amp;education.html">Work &amp; education</a></li>
+            <li><a href="soccer.html" aria-current="page">Soccer</a></li>
           </ul>
         </nav>
-      </header>
-    </div>
+      </div>
+    </header>
 
-    <main>
-      <div class="wrapper">
-        <h1>Nick's Soccer Journey</h1>
+    <main id="main">
+      <div class="wrapper page-title">
+        <h1>Soccer</h1>
       </div>
 
-      <!-- Main Image -->
-      <img
-        class="hero-image"
-        src="images/IMG_0146.PNG"
-        alt="Nick Nogueira in action on the soccer field during a match"
-      />
+      <figure class="match-photo">
+        <img src="images/match-pink-kit.jpg" width="1170" height="783" alt="Nick in a pink kit with the ball at his feet during a match" />
+      </figure>
 
-      <!-- Player Section -->
-      <section>
-        <div class="wrapper">
-          <h2>Player</h2>
-          <p>
-            Versatile and intelligent attacker/midfielder who can play effectively in the midfield or as a false 9. Possesses a high soccer IQ to read the game, create space between lines, and make quick and decisive actions under pressure. Excellent understanding of positioning and movement enables him to connect play, create scoring opportunities, and contribute to the team’s attacking flow.
-          </p>
-          <p>Hardworking and gritty competitor who relishes the physical and mental challenges of the game. Leads by example with his work rate, communication, and composure. Team-first player with a focus on getting the little things right in pressing, tracking back, and maintaining shape. Leverages leadership, discipline, and soccer IQ to influence every aspect of the game.</p>
-        </div>
-      </section>
+      <div class="wrapper">
+        <section>
+          <h2>How I play</h2>
+          <p>I play attacking midfield or as a false 9. My game is reading the play: finding space between the lines, moving to connect passes, and making quick decisions under pressure to set up chances.</p>
+          <p>I like the physical and mental grind of the game, and I try to lead by example with my work rate, my communication and staying calm. I care about the small jobs too, like pressing, tracking back and keeping our shape.</p>
+        </section>
 
-      <!-- Teams Section -->
-      <section id="teams">
-        <div class="wrapper">
+        <section id="teams">
           <h2>Teams</h2>
-          <ul>
-            <li>Stonehill Club Soccer (Captain) <strong>Current</strong></li>
-            <li>Dot FC(Semi-Pro) <strong>Practice Player 2024-Present</strong></li>
-            <li>Boston Bolts <strong>2023</strong></li>
-            <li>Juventus <strong>2022</strong></li>
-            <li>Boston College High Varsity Soccer <strong>2021–2023</strong></li>
-          </ul>
-        </div>
-      </section>
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Team</th>
+                <th scope="col">Role</th>
+                <th scope="col">Years</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Stonehill College club soccer</td>
+                <td>Captain</td>
+                <td>2024 to now</td>
+              </tr>
+              <tr>
+                <td>Dot FC (semi-pro)</td>
+                <td>Practice player</td>
+                <td>2024 to now</td>
+              </tr>
+              <tr>
+                <td>Boston Bolts</td>
+                <td>Player</td>
+                <td>2023</td>
+              </tr>
+              <tr>
+                <td>Juventus</td>
+                <td>Player</td>
+                <td>2022</td>
+              </tr>
+              <tr>
+                <td>Boston College High School varsity</td>
+                <td>Player</td>
+                <td>2021 to 2023</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
 
-      <!-- Accolades Section -->
-      <section id="accolades">
-        <div class="wrapper">
-          <h2>Accolades</h2>
+        <section id="honors">
+          <h2>Honors</h2>
           <ul>
-            <li>Club Soccer Captain</li>
-            <li>Catholic Conference Champion <strong>(2021)</strong></li>
-            <li>2× Man of the Match</li>
+            <li>Catholic Conference champion, 2021</li>
+            <li>Man of the match twice</li>
           </ul>
-        </div>
-      </section>
+        </section>
 
-      <!-- Highlights Section -->
-      <section id="highlights">
-        <div class="wrapper">
+        <section id="highlights">
           <h2>Highlights</h2>
-
-          <p>
-            Watch some of my recent highlight videos below.
-          </p>
-
-          <ul>
-            <li>
-              <a
-                href="https://www.youtube.com/embed/QAClwj3Y6FI"
-                target="youtubePlayer"
-              >
-                Highlight Video 2022
-              </a>
-            </li>
-            <li>
-              <a
-                href="https://www.youtube.com/embed/RPTY-q9WLbc"
-                target="youtubePlayer"
-              >
-                Highlight Video 2022–2023
-              </a>
-            </li>
-          </ul>
-
-          <iframe
-            name="youtubePlayer"
-            title="Nick Nogueira Soccer Highlights"
-            width="515"
-            height="380"
-            src=""
-            allowfullscreen
-          >
-          </iframe>
-        </div>
-      </section>
-
-      <!-- Contact Section -->
-      <section id="contact" class="contact-info">
-          <div class="wrapper">
-            <h2>Contact</h2>
-
-            <p>
-              <strong>Email:</strong>
-              <a href="mailto:nnogueira2@students.stonehill.edu">
-                nnogueira2@students.stonehill.edu
-              </a>
-            </p>
-
-            <p>
-              <strong>Phone:</strong>
-              <a href="tel:15083618847">(508) 361-8847</a>
-            </p>
-
-            <p>
-              <strong>LinkedIn:</strong>
-              <a
-                href="https://www.linkedin.com/in/nick-nogueira/"
-                target="_blank"
-                rel="noopener"
-              >
-                linkedin.com/in/nick-nogueira
-              </a>
-            </p>
+          <div class="videos">
+            <iframe src="https://www.youtube-nocookie.com/embed/QAClwj3Y6FI" title="Highlight video, 2022" loading="lazy" allowfullscreen></iframe>
+            <iframe src="https://www.youtube-nocookie.com/embed/RPTY-q9WLbc" title="Highlight video, 2022–23 season" loading="lazy" allowfullscreen></iframe>
           </div>
         </section>
-      </main>
+      </div>
+    </main>
 
-      <footer>
-        &copy; Nick Nogueira, All rights reserved
-      </footer>
+    <footer class="site-footer">
+      <div class="wrapper">
+        <h2>Get in touch</h2>
+        <ul class="contact-list">
+          <li><a href="mailto:nnogueira2@students.stonehill.edu">nnogueira2@students.stonehill.edu</a></li>
+          <li><a href="tel:+15083618847">(508)&nbsp;361-8847</a></li>
+          <li><a href="https://www.linkedin.com/in/nick-nogueira/">LinkedIn</a></li>
+          <li><a href="https://github.com/Nicolas-Nogueira">GitHub</a></li>
+        </ul>
+      </div>
+    </footer>
   </body>
 </html>
