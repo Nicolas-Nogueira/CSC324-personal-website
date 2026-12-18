@@ -183,14 +183,10 @@ a:hover {
 .contact-list {
     list-style: none;
     padding: 0;
-    margin: 0 0 2rem;
+    margin: 0;
     display: flex;
     flex-wrap: wrap;
     gap: 0.5rem 2rem;
-}
-
-.site-footer small {
-    color: var(--line);
 }
 
 /* Home hero: the headshot sits on the halfway line, ringed like the centre circle */
