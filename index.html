@@ -1,87 +1,66 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8" />
-        <meta name="description" content="Personal website of Nicolas Nogueira, Computer Science student at Stonehill College." />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>Nicolas Nogueira</title>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Nick Nogueira, computer science student at Stonehill College. Data projects, work, and soccer." />
+    <title>Nick Nogueira</title>
+    <link href="css/styles.css" rel="stylesheet" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrapper">
+        <a class="site-name" href="index.html">Nick Nogueira</a>
+        <nav aria-label="Main">
+          <ul class="nav-list">
+            <li><a href="index.html" aria-current="page">About</a></li>
+            <li><a href="work&amp;education.html">Work &amp; education</a></li>
+            <li><a href="soccer.html">Soccer</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
 
-        <link href="css/styles.css" rel="stylesheet" /> 
-    </head>
-    <body>
+    <main id="main">
+      <div class="hero">
         <div class="wrapper">
-            <header>
-                <nav>
-                    <!-- Notice the class name here (nav-list is the list of links) -->
-                    <ul class="nav-list">
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="work&education.html">Work & Education</a></li>
-                        <li><a href="soccer.html">Soccer</a></li>
-                    </ul>
-                </nav>
-            </header>
+          <div>
+            <h1>Nick Nogueira</h1>
+            <p>Computer science student at Stonehill College, graduating in 2027. I build data projects, most of them about soccer, and I play it too.</p>
+          </div>
+          <figure class="hero-photo">
+            <img src="images/headshot.jpg" width="900" height="675" alt="Headshot of Nick Nogueira, smiling, in a dark polo shirt" />
+          </figure>
         </div>
-        <main>
-            <div class="wrapper">
-                <h1>About me</h1>
-            </div>
-            <!-- Notice that this banner is not inside a wrapper div -->
-            <img class="banner" src="images/nogueira-nick-headshot.png" alt="Professional headshot portrait of Nicolas Nogueira"/>
+      </div>
 
-            
-            <div class="wrapper">
-                <p>My name is Nicolas Nogueira. I was born and raised in Framingham, Massachusetts. My parents are immigrants from Brazil, which makes me a first-generation American, and I am very proud of my Brazilian heritage. My culture has influenced my values, particularly my great appreciation for family, friendship, and hard work.</p>
-                <p>I am inherently curious and have always been interested in technology and innovation. A part of this curiosity began at a young age, my uncle has been working at Apple since I was a kid, and he enjoys telling the story of how I used to crawl into his room just to play with his computers. Being exposed to him and witnessing his passion for technology ignited something in me from a young age. Due to this passion, I am currently pursuing a degree in Computer Science at Stonehill College with minors in Business and Data Analysis, and I am set to graduate in 2027. I am particularly interested in the area of technology and strategy, how technology can create impact.</p>
-                <p>Academically, I am interested in many things. However, outside of academics, I enjoy being outdoors and staying active. Soccer has been a huge part of my life since I was a kid. Soccer has influenced my work ethic, leadership skills, and competitive nature, and it will always be a big part of who I am. Soccer has taught me the value of teamwork, perseverance, and testing my personal limits.</p>
-                <p>Overall, I strive to combine my cultural roots, intellectual curiosity, and passion for growth into everything I pursue.</p>
-                <div class="card-container">
-                    <section class="card">
-                        <!--pic that is important to me-->
-                        <img class="banner" src="images/IMG_0752.JPG" alt="Personal photo from Nick's life and interests"/>
-                    </section>
-                    <section class="card">
-                        <!--pic that is important to me-->
-                        <img class="banner" src="images/42CFB6B1-F94F-4BF4-8118-AFA2E14E104B.JPG" alt="Personal photo from Nick's life and interests"/>
-                    </section>
-                    <section class="card">
-                        <!--pic that is important to me-->
-                        <img class="banner" src="images/IMG_0001.PNG" alt="Personal photo from Nick's life and interests"/>
-                        <img class="banner" src="images/IMG_0019.JPG" alt="Personal photo from Nick's life and interests"/>
-                    </section>
-                </div>
-            </div>
+      <section class="wrapper">
+        <h2>About me</h2>
+        <p>I grew up in Framingham, Massachusetts. My parents moved here from Brazil, so I'm a first-generation American, and I'm proud of that. It's where my values come from: family, friendship and hard work.</p>
+        <p>I got into technology early. My uncle has worked at Apple since I was a kid, and he still tells the story of me crawling into his room to play with his computers. Seeing how much he cared about his work stuck with me. Now I study computer science at Stonehill College, with minors in business administration and data analytics. What interests me most is where technology meets strategy, and how it changes the way a business or a team works.</p>
+        <p>Outside of class I like being outdoors and staying active. Soccer has been a big part of my life since I was little. It taught me to work hard, lead, compete, and push past what I thought my limits were.</p>
 
-            <!-- Contact Section -->
-            <section id="contact" class="contact-info">
-                <div class="wrapper">
-                  <h2>Contact</h2>
-        
-                  <p>
-                    <strong>Email:</strong>
-                    <a href="mailto:nnogueira2@students.stonehill.edu">
-                      nnogueira2@students.stonehill.edu
-                    </a>
-                  </p>
-        
-                  <p>
-                    <strong>Phone:</strong>
-                    <a href="tel:15083618847">(508) 361-8847</a>
-                  </p>
-        
-                  <p>
-                    <strong>LinkedIn:</strong>
-                    <a href="https://www.linkedin.com/in/nick-nogueira/" target="_blank">
-                      linkedin.com/in/nick-nogueira
-                    </a>
-                  </p>
-                </div>
-              </section>
-  
-        </main>
+        <div class="photo-grid">
+          <img src="images/family.jpg" width="900" height="1200" loading="lazy" alt="Nick with a group of family on a rooftop terrace, smiling for the camera" />
+          <img src="images/club-team.jpg" width="900" height="1200" loading="lazy" alt="Stonehill club soccer team posing together on the field at night" />
+          <img src="images/striking-ball.jpg" width="1170" height="731" loading="lazy" alt="Nick in a maroon kit striking the ball during a match" />
+          <img src="images/warmup.jpg" width="1600" height="1067" loading="lazy" alt="Nick jogging in a black hoodie during pre-game warm-ups" />
+        </div>
+      </section>
+    </main>
 
-        <footer>
-            <!-- Add a (fake) copyright -->
-            &copy; Nick Nogueira, All rights Reserved             
-        </footer>
-    </body>
+    <footer class="site-footer">
+      <div class="wrapper">
+        <h2>Get in touch</h2>
+        <ul class="contact-list">
+          <li><a href="mailto:nnogueira2@students.stonehill.edu">nnogueira2@students.stonehill.edu</a></li>
+          <li><a href="tel:+15083618847">(508)&nbsp;361-8847</a></li>
+          <li><a href="https://www.linkedin.com/in/nick-nogueira/">LinkedIn</a></li>
+          <li><a href="https://github.com/Nicolas-Nogueira">GitHub</a></li>
+        </ul>
+        <small>&copy; Nick Nogueira</small>
+      </div>
+    </footer>
+  </body>
 </html>
